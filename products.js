@@ -1,0 +1,77 @@
+// ============================================================
+// EDIT THIS LIST — your product catalogue
+// ============================================================
+const products = [
+  {
+    name: "Digital EA",
+    tagline: "CAPS curriculum tracking for teachers",
+    description:
+      "A web app for South African teachers to track CAPS curriculum progress and term plans.",
+    features: [
+      "CAPS curriculum tracking",
+      "Term planner & tracker",
+      "Teacher-friendly dashboard",
+      "Progress reporting"
+    ],
+    price: "Free",
+    version: "1.0",
+    buttonText: "Open App",
+    buttonLink: "https://digital-ea-teal.vercel.app",
+    icon: "📚",
+    colour: "#2563eb"
+  },
+  {
+    name: "DFG Analytics",
+    tagline: "School marks & results analysis",
+    description:
+      "A desktop programme to analyse school marks and results quickly and easily.",
+    features: [
+      "Import and analyse marks",
+      "Generate result summaries",
+      "Class and grade comparisons",
+      "Export reports"
+    ],
+    price: "Free",
+    version: "1.0",
+    buttonText: "Download Free",
+    buttonLink: "downloads/DFG-Analytics.exe",
+    icon: "📊",
+    colour: "#059669"
+  },
+  {
+    name: "DFG Simple Timetable",
+    tagline: "Simple school timetable maker",
+    description:
+      "A lightweight desktop programme for building simple school timetables.",
+    features: [
+      "Drag-and-drop periods",
+      "Subject and teacher assignment",
+      "Print timetables",
+      "Easy weekly view"
+    ],
+    price: "Free",
+    version: "1.0",
+    buttonText: "Download Free",
+    buttonLink: "downloads/DFG-Simple-Timetable.exe",
+    icon: "🕒",
+    colour: "#0891b2"
+  },
+  {
+    name: "DFG Timetabler",
+    tagline: "Full school timetabler",
+    description:
+      "A full-featured desktop timetabler for complete school scheduling needs.",
+    features: [
+      "Full timetable generation",
+      "Clash detection",
+      "Room and teacher management",
+      "Multiple grade support"
+    ],
+    price: "Free",
+    version: "1.0",
+    buttonText: "Download Free",
+    buttonLink: "downloads/DFG-Timetabler.exe",
+    icon: "📅",
+    colour: "#7c3aed"
+  }
+];

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DFG Capital — Smarter Technology Solutions for South African Schools</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
+        <img src="logo.jpeg" alt="DFG Capital logo" class="logo" />
+        <div class="brand">
+          <div class="brand-name">DFG Capital</div>
+          <div class="brand-subtitle">Smarter Technology Solutions for South African Schools</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <img
+        src="poster.png"
+        alt="DFG Capital poster"
+        class="poster"
+        loading="lazy"
+      />
+    </div>
+  </section>
+
+  <!-- Products grid -->
+  <section class="products-section">
+    <div class="container">
+      <h2 class="section-title">Our Products</h2>
+      <div class="product-grid" id="product-grid"></div>
+    </div>
+  </section>
+
+  <!-- WhatsApp floating button -->
+  <a href="https://wa.me/27XXXXXXXXX" class="whatsapp-fab" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+    <span class="whatsapp-icon">&#9742;</span>
+    <span class="whatsapp-label">WhatsApp</span>
+  </a>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> DFG Capital. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+  <script>
+    (function renderProducts() {
+      const grid = document.getElementById('product-grid');
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      products.forEach(function (p) {
+        const isExe = p.buttonLink.toLowerCase().endsWith('.exe');
+        const card = document.createElement('article');
+        card.className = 'product-card';
+        card.style.borderLeftColor = p.colour;
+
+        card.innerHTML =
+          '<div class="card-icon" style="background:' + p.colour + '22; color:' + p.colour + '">' +
+          p.icon +
+          '</div>' +
+          '<div class="card-screenshot">Screenshot coming soon</div>' +
+          '<div class="card-body">' +
+          '<span class="price-badge">Free</span>' +
+          '<h3 class="card-name">' + p.name + '</h3>' +
+          '<p class="card-tagline">' + p.tagline + '</p>' +
+          '<p class="card-description">' + p.description + '</p>' +
+          '<ul class="card-features">' +
+          p.features.map(function (f) { return '<li>' + f + '</li>'; }).join('') +
+          '</ul>' +
+          '<div class="card-meta"><span>v' + p.version + '</span><span>' + p.price + '</span></div>' +
+          '<a href="' + p.buttonLink + '" class="btn btn-primary" target="_blank" rel="noopener noreferrer">' +
+          p.buttonText +
+          '</a>' +
+          (isExe
+            ? '<p class="exe-note">Windows: if you see \'Windows protected your PC\', click More info &gt; Run anyway.</p>'
+            : '') +
+          '</div>';
+
+        grid.appendChild(card);
+      });
+    })();
+  </script>
+</body>
+</html>
