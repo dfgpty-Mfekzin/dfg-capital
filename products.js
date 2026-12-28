@@ -13,12 +13,13 @@ const products = [
       "Teacher-friendly dashboard",
       "Progress reporting"
     ],
-    price: "Free",
+    price: "120 days free, then paid licence",
     version: "1.0",
     buttonText: "Open App",
-    buttonLink: "https://digital-ea-teal.vercel.app",
+    buttonLink: "https://caps-teacher-app.vercel.app/",
     icon: "📚",
-    colour: "#2563eb"
+    colour: "#2563eb",
+    poster: "poster-digital-ea.png"
   },
   {
     name: "DFG Analytics",
@@ -31,12 +32,13 @@ const products = [
       "Class and grade comparisons",
       "Export reports"
     ],
-    price: "Free",
+    price: "6 months trial, then annual licence",
     version: "1.0",
     buttonText: "Download Free",
     buttonLink: "downloads/DFG-Analytics.exe",
     icon: "📊",
-    colour: "#059669"
+    colour: "#059669",
+    poster: "poster-analytics.png"
   },
   {
     name: "DFG Simple Timetable",
@@ -49,12 +51,13 @@ const products = [
       "Print timetables",
       "Easy weekly view"
     ],
-    price: "Free",
+    price: "Free 2-year licence",
     version: "1.0",
     buttonText: "Download Free",
     buttonLink: "downloads/DFG-Simple-Timetable.exe",
     icon: "🕒",
-    colour: "#0891b2"
+    colour: "#0891b2",
+    poster: "poster-simple-timetable.png"
   },
   {
     name: "DFG Timetabler",
@@ -67,11 +70,12 @@ const products = [
       "Room and teacher management",
       "Multiple grade support"
     ],
-    price: "Free",
+    price: "6 months trial, then annual licence",
     version: "1.0",
     buttonText: "Download Free",
     buttonLink: "downloads/DFG-Timetabler.exe",
     icon: "📅",
-    colour: "#7c3aed"
+    colour: "#7c3aed",
+    poster: "poster-timetabler.png"
   }
 ];
