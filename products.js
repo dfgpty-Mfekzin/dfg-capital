@@ -35,7 +35,7 @@ const products = [
     price: "6 months trial, then annual licence",
     version: "1.0",
     buttonText: "Download Free",
-    buttonLink: "downloads/DFG-Analytics.exe",
+    buttonLink: "https://github.com/dfgpty-Mfekzin/dfg-capital/releases/download/v1.0/DFG-Analytics.exe",
     icon: "📊",
     colour: "#059669",
     poster: "poster-analytics.png"
@@ -54,7 +54,7 @@ const products = [
     price: "Free 2-year licence",
     version: "1.0",
     buttonText: "Download Free",
-    buttonLink: "downloads/DFG-Simple-Timetable.exe",
+    buttonLink: "https://github.com/dfgpty-Mfekzin/dfg-capital/releases/download/v1.0/DFG-Simple-Timetable.exe",
     icon: "🕒",
     colour: "#0891b2",
     poster: "poster-simple-timetable.png"
@@ -73,7 +73,7 @@ const products = [
     price: "6 months trial, then annual licence",
     version: "1.0",
     buttonText: "Download Free",
-    buttonLink: "downloads/DFG-Timetabler.exe",
+    buttonLink: "https://github.com/dfgpty-Mfekzin/dfg-capital/releases/download/v1.0/DFG-Timetabler.exe",
     icon: "📅",
     colour: "#7c3aed",
     poster: "poster-timetabler.png"
