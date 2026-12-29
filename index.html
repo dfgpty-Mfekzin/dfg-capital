@@ -36,6 +36,123 @@
     </div>
   </section>
 
+  <!-- Program details -->
+  <section class="program-details">
+    <div class="container">
+      <h2 class="section-title">Program Details</h2>
+
+      <!-- Digital EA -->
+      <div class="program-block" id="digital-ea-detail">
+        <h3 class="program-title">Digital EA</h3>
+        <div class="tiers-columns">
+          <div class="tier-card">
+            <h4>Digital EA Standard — R400 per year</h4>
+            <ul class="feature-list">
+              <li>Lesson plans with daily and weekly teaching content</li>
+              <li>Custom lesson plan templates</li>
+              <li>Lesson tracking and "Mark as Taught"</li>
+              <li>School calendar, term tracker and curriculum coverage</li>
+              <li>Assessments, examinations, projects and memorandums</li>
+              <li>Document uploads (Word, text, spreadsheets, typed PDFs) and photos kept as notes</li>
+              <li>Printing and PDF export</li>
+              <li>Normal English level</li>
+              <li>Data stored on the device</li>
+            </ul>
+          </div>
+          <div class="tier-card">
+            <h4>Digital EA Professional — R600 per year</h4>
+            <p class="tier-note">Everything in Standard, plus:</p>
+            <ul class="feature-list">
+              <li>Batch lesson generation for several weeks or a term</li>
+              <li>Simple English and In-Depth levels</li>
+              <li>Text reading (OCR) from photos and scanned PDFs</li>
+              <li>Learner Notes Generator</li>
+              <li>Notes Summarizer</li>
+              <li>Lesson Helper with built-in guidance (not live AI)</li>
+              <li>Cloud synchronisation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- DFG Analytics -->
+      <div class="program-block" id="analytics-detail">
+        <h3 class="program-title">DFG Analytics</h3>
+        <ul class="feature-list">
+          <li>Import from SA-SAMS: learners, subjects, classes, marks, attendance and promotion history</li>
+          <li>Dashboard with grade, class, subject and learner performance</li>
+          <li>Term-by-term and multi-year trends</li>
+          <li>At-risk learners and intervention tracking</li>
+          <li>Teacher analysis and school evaluation by grade and subject</li>
+          <li>What-if analysis, predictive risk and class forecasts</li>
+          <li>Learner reports, PDF exports and Excel exports</li>
+          <li>Offline use, safety backups and database health checks</li>
+        </ul>
+        <div class="packages-table-wrapper">
+          <table class="packages-table">
+            <thead>
+              <tr><th></th><th>Essential</th><th>Plus</th><th>Pro</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Price</td><td>R1,700</td><td>R2,900</td><td>R4,100</td></tr>
+              <tr><td>Trend years</td><td>1</td><td>3</td><td>5</td></tr>
+              <tr><td>PDF export</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+              <tr><td>Excel, attendance, what-if, teacher workload</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+              <tr><td>Predictive risk</td><td>No</td><td>2 models</td><td>4 models</td></tr>
+              <tr><td>Drift checks, class forecast, batch reports</td><td>No</td><td>No</td><td>Yes</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="trial-note">There is a 180-day trial with Pro features.</p>
+      </div>
+
+      <!-- DFG Simple Timetable -->
+      <div class="program-block" id="simple-timetable-detail">
+        <h3 class="program-title">DFG Simple Timetable</h3>
+        <ul class="feature-list">
+          <li>School name, type (primary, high or combined) and school year</li>
+          <li>Fixed Monday to Friday week</li>
+          <li>Set the number of periods per day, with start and end times for each</li>
+          <li>Enter teacher surname, subject, class and hours per week</li>
+          <li>Add, remove and save rows</li>
+          <li>Checks for incomplete rows and invalid hours</li>
+          <li>Generates automatically using the bundled FET engine</li>
+          <li>Warns if a FET run fails or lessons can't all be placed</li>
+          <li>Shows the resulting teacher and class timetables inside the app, saved as HTML files</li>
+          <li>Works offline and saves data on the computer</li>
+          <li>Startup splash screen and About page with your contact details</li>
+          <li>730-day (two-year) trial, after which it locks</li>
+        </ul>
+      </div>
+
+      <!-- DFG Timetabler -->
+      <div class="program-block" id="timetabler-detail">
+        <h3 class="program-title">DFG Timetabler</h3>
+        <ul class="feature-list">
+          <li>Import from SA-SAMS, with the database opened read-only</li>
+          <li>Primary, high or combined school setup, with grade and subject locks</li>
+          <li>Bell times, including registration, break, lunch and assembly</li>
+          <li>Rooms, custom subjects and manual teacher-to-class matching</li>
+          <li>Grade 10–12 choice blocks</li>
+          <li>Automatic generation, including double periods</li>
+          <li>Teacher availability and restrictions</li>
+          <li>Master timetable and manual lesson moves</li>
+          <li>January-only retraining using the latest results, saved as a draft first</li>
+          <li>CAPS hours check and clash check</li>
+          <li>Teacher load (CSV export) and hours summary</li>
+          <li>Room finder and room clashes</li>
+          <li>APS check for Grades 10–12</li>
+          <li>Teacher performance and "AI Class Composer" tabs</li>
+          <li>PDF and printable output</li>
+          <li>Suggested substitute teachers and weekly relief</li>
+          <li>Printable cover sheets and copyable WhatsApp messages</li>
+          <li>Late-reporting log</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
   <!-- WhatsApp floating button -->
   <a href="https://wa.me/27696407202" class="whatsapp-fab" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
     <span class="whatsapp-icon">&#9742;</span>
@@ -74,6 +191,12 @@
           '<ul class="card-features">' +
           p.features.map(function (f) { return '<li>' + f + '</li>'; }).join('') +
           '</ul>' +
+          '<details class="features-full">' +
+          '<summary>See all features</summary>' +
+          '<ul class="features-full-list">' +
+          p.featuresFull.map(function (f) { return '<li>' + f + '</li>'; }).join('') +
+          '</ul>' +
+          '</details>' +
           '<div class="card-meta"><span>v' + p.version + '</span><span>' + p.price + '</span></div>' +
           '<a href="' + p.buttonLink + '" class="btn btn-primary" target="_blank" rel="noopener noreferrer">' +
           p.buttonText +
